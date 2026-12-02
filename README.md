@@ -2,7 +2,7 @@
 <!-- ================= HEADER ================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:00c6ff&height=230&section=header&text=Thauhid%20Mahmud&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Deep%20Learning%20%7C%20Research&descAlignY=58&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:00c6ff&height=230&section=header&text=Thauhid%20Mahmud&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Deep%20Learning%20%7C%20Researcher&descAlignY=58&descSize=18" width="100%"/>
 </p>
 
 <!-- ================= TYPING ANIMATION ================= -->
@@ -38,12 +38,12 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Thauhid Mahmud**, a Computer Science graduate passionate about Artificial Intelligence, Machine Learning, and Deep Learning.
+Hello! I'm **Thauhid Mahmud**, a Computer Science graduate passionate about Artificial Intelligence, Machine Learning, Deep Learning, and NLP.
 
 - 🎓 Computer Science & Engineering Graduate.
 - 🔬 Interested in AI and Deep Learning Research.
 - 🧠 Exploring Computer Vision and Medical AI.
-- 💻 Practicing ANN, CNN, and Neural Network architectures.
+- 💻 Practicing ANN, CNN, NLP, and Neural Network architectures.
 - 🌱 Currently learning Vision Transformers.
 - 🎯 Interested in Explainable Artificial Intelligence.
 - 🚀 Passionate about solving real-world problems using AI.
@@ -55,7 +55,7 @@ Hello! I'm **Thauhid Mahmud**, a Computer Science graduate passionate about Arti
 ## 🎓 Education
 
 - **Degree:** Bachelor's in Computer Science and Engineering
-- **Institution:** Add Your University Name
+- **Institution:** Islamic University, Kushtia, Bangladesh
 
 ---
 
@@ -83,19 +83,21 @@ Hello! I'm **Thauhid Mahmud**, a Computer Science graduate passionate about Arti
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,r" />
+  <img src="https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white"/>
 </p>
 
 ### Machine Learning & Deep Learning
 
 <p>
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+  <img src="https://img.shields.io/badge/Detectron2-Computer%20Vision-blue?style=for-the-badge"/>
 </p>
 
 ### Tools & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,anaconda" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,anaconda,GoogleColab" />
 </p>
 
 ### Libraries
