@@ -1,4 +1,4 @@
-```html
+
 <!-- ================= HEADER ================= -->
 
 <p align="center">
@@ -199,4 +199,3 @@ Hello! I'm **Thauhid Mahmud**, a Computer Science graduate passionate about Arti
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:00c6ff&height=100&section=footer"/>
 </p>
-```
